@@ -1,0 +1,160 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.Core", "SoundWaveSharp.Core\SoundWaveSharp.Core.csproj", "{AAFF4736-E383-4F34-8673-C2DE27C91EDD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.Audio", "SoundWaveSharp.Audio\SoundWaveSharp.Audio.csproj", "{98A07611-2B0F-4AFF-9B96-7BBB70B01287}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.DSP", "SoundWaveSharp.DSP\SoundWaveSharp.DSP.csproj", "{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.Midi", "SoundWaveSharp.Midi\SoundWaveSharp.Midi.csproj", "{1AD0AAA5-28C6-47F9-92EA-886308081642}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.Instruments", "SoundWaveSharp.Instruments\SoundWaveSharp.Instruments.csproj", "{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.Effects", "SoundWaveSharp.Effects\SoundWaveSharp.Effects.csproj", "{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.Separation", "SoundWaveSharp.Separation\SoundWaveSharp.Separation.csproj", "{228CD917-FE0A-486C-8810-9F494B54AD3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.Loops", "SoundWaveSharp.Loops\SoundWaveSharp.Loops.csproj", "{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.App", "SoundWaveSharp.App\SoundWaveSharp.App.csproj", "{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoundWaveSharp.Tests", "SoundWaveSharp.Tests\SoundWaveSharp.Tests.csproj", "{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Debug|x64.Build.0 = Debug|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Debug|x86.Build.0 = Debug|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Release|x64.ActiveCfg = Release|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Release|x64.Build.0 = Release|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Release|x86.ActiveCfg = Release|Any CPU
+		{AAFF4736-E383-4F34-8673-C2DE27C91EDD}.Release|x86.Build.0 = Release|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Debug|x64.Build.0 = Debug|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Debug|x86.Build.0 = Debug|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Release|x64.ActiveCfg = Release|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Release|x64.Build.0 = Release|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Release|x86.ActiveCfg = Release|Any CPU
+		{98A07611-2B0F-4AFF-9B96-7BBB70B01287}.Release|x86.Build.0 = Release|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Debug|x64.Build.0 = Debug|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Debug|x86.Build.0 = Debug|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Release|x64.ActiveCfg = Release|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Release|x64.Build.0 = Release|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Release|x86.ActiveCfg = Release|Any CPU
+		{4D3D2F53-0869-49A4-9C3F-285FD9EE850B}.Release|x86.Build.0 = Release|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Debug|x64.Build.0 = Debug|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Debug|x86.Build.0 = Debug|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Release|x64.ActiveCfg = Release|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Release|x64.Build.0 = Release|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Release|x86.ActiveCfg = Release|Any CPU
+		{1AD0AAA5-28C6-47F9-92EA-886308081642}.Release|x86.Build.0 = Release|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Debug|x64.Build.0 = Debug|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Debug|x86.Build.0 = Debug|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Release|x64.ActiveCfg = Release|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Release|x64.Build.0 = Release|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Release|x86.ActiveCfg = Release|Any CPU
+		{EC7CD822-4CF4-4106-9159-48B27E0DDD8F}.Release|x86.Build.0 = Release|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Debug|x64.Build.0 = Debug|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Debug|x86.Build.0 = Debug|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Release|x64.ActiveCfg = Release|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Release|x64.Build.0 = Release|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Release|x86.ActiveCfg = Release|Any CPU
+		{6F98F99E-C97F-461D-AAFC-F1E63B08D25B}.Release|x86.Build.0 = Release|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Debug|x64.Build.0 = Debug|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Debug|x86.Build.0 = Debug|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Release|x64.ActiveCfg = Release|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Release|x64.Build.0 = Release|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Release|x86.ActiveCfg = Release|Any CPU
+		{228CD917-FE0A-486C-8810-9F494B54AD3B}.Release|x86.Build.0 = Release|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Debug|x64.Build.0 = Debug|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Debug|x86.Build.0 = Debug|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Release|x64.ActiveCfg = Release|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Release|x64.Build.0 = Release|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Release|x86.ActiveCfg = Release|Any CPU
+		{31D11EB0-7E94-47C4-9D47-BD04040BCC5F}.Release|x86.Build.0 = Release|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Debug|x64.Build.0 = Debug|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Debug|x86.Build.0 = Debug|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Release|x64.ActiveCfg = Release|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Release|x64.Build.0 = Release|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Release|x86.ActiveCfg = Release|Any CPU
+		{279FF11E-4ABE-49A8-A518-B6D7DFBB67DF}.Release|x86.Build.0 = Release|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Debug|x64.Build.0 = Debug|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Debug|x86.Build.0 = Debug|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Release|x64.ActiveCfg = Release|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Release|x64.Build.0 = Release|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Release|x86.ActiveCfg = Release|Any CPU
+		{3449CB39-57B6-4E2F-91F9-FAAC80C7840F}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
